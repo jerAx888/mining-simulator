@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --col-stone: #8B8B8B;
+  --col-copper: #B87333;
+  --col-iron: #A8A9AD;
+  --col-gold: #FFD700;
+  --col-diamond: #00FFFF;
+}
+
+body {
+  background: #0a0a0a;
+  font-family: 'Rajdhani', sans-serif;
+  user-select: none;
+}
+
+.hud-panel {
+  background: rgba(0,0,0,0.75);
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 8px;
+}
+
+.rarity-stone   { color: #aaa; }
+.rarity-copper  { color: #B87333; }
+.rarity-iron    { color: #C0C0C0; }
+.rarity-gold    { color: #FFD700; }
+.rarity-diamond { color: #00FFFF; }
+
+@keyframes popup-fade {
+  0%   { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-40px); }
+}
+
+.popup-anim {
+  animation: popup-fade 1.4s ease forwards;
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 6px #FFD700; }
+  50%       { box-shadow: 0 0 20px #FFD700; }
+}
+
+.pulse-gold { animation: pulse-gold 1.5s infinite; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: rgba(0,0,0,0.3); }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 2px; }
